@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="nl-NL" dir="ltr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Privacybeleid — Niu Lai</title>
+  <meta name="description" content="Privacybeleid for Niu Lai.">
+  <link rel="canonical" href="https://niulai.icu/nl-NL/privacy.html">
+  <style>
+    :root {
+      --cream: #FAF4E8;
+      --cream-soft: #A79A88;
+      --night: #100D09;
+      --night-raised: #1E1912;
+      --amber: #FFB63D;
+      --amber-dim: #3A2E17;
+      --hairline: #342C23;
+      --max: 44rem;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background: var(--night);
+      color: var(--cream);
+      line-height: 1.6;
+    }
+    a { color: var(--amber); }
+    a:hover { text-decoration: none; }
+    .wrap { max-width: var(--max); margin: 0 auto; padding: 1.5rem 1.25rem 3rem; }
+    header {
+      display: flex; flex-wrap: wrap; gap: 1rem; align-items: center;
+      justify-content: space-between; padding-bottom: 1.25rem;
+      border-bottom: 1px solid var(--hairline); margin-bottom: 2rem;
+    }
+    .brand { font-weight: 800; letter-spacing: 0.04em; font-size: 1.1rem; }
+    .tagline { color: var(--cream-soft); font-size: 0.95rem; margin-top: 0.15rem; }
+    nav { display: flex; flex-wrap: wrap; gap: 0.75rem 1rem; }
+    nav a {
+      color: var(--cream-soft); text-decoration: none; font-weight: 600; font-size: 0.95rem;
+    }
+    nav a.active, nav a:hover { color: var(--amber); }
+    .lang { margin-top: 0.5rem; }
+    .lang label { color: var(--cream-soft); font-size: 0.85rem; margin-right: 0.5rem; }
+    select {
+      background: var(--night-raised); color: var(--cream); border: 1px solid var(--hairline);
+      border-radius: 0.5rem; padding: 0.35rem 0.5rem; font: inherit;
+    }
+    h1 { font-size: clamp(1.75rem, 4vw, 2.35rem); line-height: 1.15; margin: 0 0 0.75rem; }
+    h2 {
+      font-size: 1.15rem; margin: 2rem 0 0.5rem; color: var(--amber);
+    }
+    p, li { color: var(--cream); }
+    .lead { font-size: 1.05rem; color: var(--cream-soft); margin-bottom: 1.5rem; }
+    .card {
+      background: var(--night-raised); border: 1px solid var(--hairline);
+      border-radius: 1rem; padding: 1.1rem 1.2rem; margin: 1rem 0;
+    }
+    .card h3 { margin: 0 0 0.35rem; font-size: 1rem; }
+    .card p { margin: 0; color: var(--cream-soft); }
+    ol.steps { padding-left: 1.2rem; }
+    ol.steps li { margin: 0.65rem 0; }
+    ol.steps strong { color: var(--cream); }
+    .meta { color: var(--cream-soft); font-size: 0.9rem; margin-top: 2.5rem; }
+    footer { border-top: 1px solid var(--hairline); padding-top: 1rem; }
+  </style>
+  <script>
+    document.addEventListener('DOMContentLoaded', function () {
+      var picker = document.getElementById('locale-picker');
+      if (picker) picker.addEventListener('change', function () {
+        window.location.href = picker.value;
+      });
+    });
+  </script>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div>
+        <div class="brand">Niu Lai</div>
+        <div class="tagline">Moe. Wakker. Herhaal.</div>
+      </div>
+      <div>
+        <nav aria-label="Site">
+      <a href="/nl-NL/index.html">Support</a>
+      <a href="/nl-NL/privacy.html" class="active">Privacy</a>
+      <a href="/nl-NL/terms.html">Voorwaarden</a>
+        </nav>
+        <div class="lang">
+          <label for="locale-picker">Taal</label>
+          <select id="locale-picker" aria-label="Taal">
+        <option value="/ar-SA/privacy.html">Niu Lai</option>
+        <option value="/ca/privacy.html">Niu Lai</option>
+        <option value="/cs/privacy.html">Niu Lai</option>
+        <option value="/da/privacy.html">Niu Lai</option>
+        <option value="/de-DE/privacy.html">Niu Lai</option>
+        <option value="/el/privacy.html">Niu Lai</option>
+        <option value="/en-AU/privacy.html">Niu Lai</option>
+        <option value="/en-CA/privacy.html">Niu Lai</option>
+        <option value="/en-GB/privacy.html">Niu Lai</option>
+        <option value="/privacy/">Niu Lai</option>
+        <option value="/es-ES/privacy.html">Niu Lai</option>
+        <option value="/es-MX/privacy.html">Niu Lai</option>
+        <option value="/fi/privacy.html">Niu Lai</option>
+        <option value="/fr-CA/privacy.html">Niu Lai</option>
+        <option value="/fr-FR/privacy.html">Niu Lai</option>
+        <option value="/he/privacy.html">Niu Lai</option>
+        <option value="/hi/privacy.html">Niu Lai</option>
+        <option value="/hr/privacy.html">Niu Lai</option>
+        <option value="/hu/privacy.html">Niu Lai</option>
+        <option value="/id/privacy.html">Niu Lai</option>
+        <option value="/it/privacy.html">Niu Lai</option>
+        <option value="/ja/privacy.html">Niu Lai</option>
+        <option value="/ko/privacy.html">Niu Lai</option>
+        <option value="/ms/privacy.html">Niu Lai</option>
+        <option value="/nl-NL/privacy.html" selected>Niu Lai</option>
+        <option value="/no/privacy.html">Niu Lai</option>
+        <option value="/pl/privacy.html">Niu Lai</option>
+        <option value="/pt-BR/privacy.html">Niu Lai</option>
+        <option value="/pt-PT/privacy.html">Niu Lai</option>
+        <option value="/ro/privacy.html">Niu Lai</option>
+        <option value="/ru/privacy.html">Niu Lai</option>
+        <option value="/sk/privacy.html">Niu Lai</option>
+        <option value="/sv/privacy.html">Niu Lai</option>
+        <option value="/th/privacy.html">Niu Lai</option>
+        <option value="/tr/privacy.html">Niu Lai</option>
+        <option value="/uk/privacy.html">Niu Lai</option>
+        <option value="/vi/privacy.html">Niu Lai</option>
+        <option value="/zh-Hans/privacy.html">牛来</option>
+        <option value="/zh-Hant/privacy.html">牛來</option>
+          </select>
+        </div>
+      </div>
+    </header>
+    <main>
+      <h1>Privacybeleid</h1>
+      <p class="lead">Niu Lai luistert alleen tijdens de actieve wek-uitdaging. Moe-detectie draait op je apparaat. Je moe is niet je wachtwoord.</p>
+      <section class="card">
+        <h3>Wat Niu Lai hoort</h3>
+        <p>De microfoon gaat aan wanneer een wek-uitdaging op scherm is en uit wanneer die eindigt. Geen achtergrondluisteren, je slaapkamer wordt nooit opgenomen.</p>
+      </section>
+      <section class="card">
+        <h3>Waar moe-detectie draait</h3>
+        <p>Moe-detectie is signaalanalyse op je apparaat. Audiobeelden worden geanalyseerd en direct verwijderd. Niets wordt geüpload of opgeslagen.</p>
+      </section>
+      <section class="card">
+        <h3>«Mama» herkennen</h3>
+        <p>Snooze-detectie gebruikt Apples spraakherkenning. Niu Lai vraagt on-device herkenning wanneer je taal het ondersteunt. Transcripten worden gecontroleerd en verwijderd — nooit opgeslagen of verzonden.</p>
+      </section>
+      <section class="card">
+        <h3>Wat wordt opgeslagen</h3>
+        <p>Je wekkers, instellingen en tellingen van moes, snoozes en voltooide uitdagingen. Geen audio, transcripten of account.</p>
+      </section>
+      <section class="card">
+        <h3>Over de systeem Stop-knop</h3>
+        <p>iOS voegt een eigen Stop-knop toe aan alarmmeldingen. Niu Lai kan die niet verwijderen, dus de wekker kan altijd zonder moe gestopt worden. De uitdaging is een ritueel, geen slot.</p>
+      </section>
+    </main>
+    <footer>
+      <p class="meta">Laatst bijgewerkt: 28 augustus 2026 · <a href="mailto:mama@niulai.icu">mama@niulai.icu</a></p>
+    </footer>
+  </div>
+</body>
+</html>

@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="ro" dir="ltr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Asistență — Niu Lai</title>
+  <meta name="description" content="Asistență for Niu Lai.">
+  <link rel="canonical" href="https://niulai.icu/ro/index.html">
+  <style>
+    :root {
+      --cream: #FAF4E8;
+      --cream-soft: #A79A88;
+      --night: #100D09;
+      --night-raised: #1E1912;
+      --amber: #FFB63D;
+      --amber-dim: #3A2E17;
+      --hairline: #342C23;
+      --max: 44rem;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background: var(--night);
+      color: var(--cream);
+      line-height: 1.6;
+    }
+    a { color: var(--amber); }
+    a:hover { text-decoration: none; }
+    .wrap { max-width: var(--max); margin: 0 auto; padding: 1.5rem 1.25rem 3rem; }
+    header {
+      display: flex; flex-wrap: wrap; gap: 1rem; align-items: center;
+      justify-content: space-between; padding-bottom: 1.25rem;
+      border-bottom: 1px solid var(--hairline); margin-bottom: 2rem;
+    }
+    .brand { font-weight: 800; letter-spacing: 0.04em; font-size: 1.1rem; }
+    .tagline { color: var(--cream-soft); font-size: 0.95rem; margin-top: 0.15rem; }
+    nav { display: flex; flex-wrap: wrap; gap: 0.75rem 1rem; }
+    nav a {
+      color: var(--cream-soft); text-decoration: none; font-weight: 600; font-size: 0.95rem;
+    }
+    nav a.active, nav a:hover { color: var(--amber); }
+    .lang { margin-top: 0.5rem; }
+    .lang label { color: var(--cream-soft); font-size: 0.85rem; margin-right: 0.5rem; }
+    select {
+      background: var(--night-raised); color: var(--cream); border: 1px solid var(--hairline);
+      border-radius: 0.5rem; padding: 0.35rem 0.5rem; font: inherit;
+    }
+    h1 { font-size: clamp(1.75rem, 4vw, 2.35rem); line-height: 1.15; margin: 0 0 0.75rem; }
+    h2 {
+      font-size: 1.15rem; margin: 2rem 0 0.5rem; color: var(--amber);
+    }
+    p, li { color: var(--cream); }
+    .lead { font-size: 1.05rem; color: var(--cream-soft); margin-bottom: 1.5rem; }
+    .card {
+      background: var(--night-raised); border: 1px solid var(--hairline);
+      border-radius: 1rem; padding: 1.1rem 1.2rem; margin: 1rem 0;
+    }
+    .card h3 { margin: 0 0 0.35rem; font-size: 1rem; }
+    .card p { margin: 0; color: var(--cream-soft); }
+    ol.steps { padding-left: 1.2rem; }
+    ol.steps li { margin: 0.65rem 0; }
+    ol.steps strong { color: var(--cream); }
+    .meta { color: var(--cream-soft); font-size: 0.9rem; margin-top: 2.5rem; }
+    footer { border-top: 1px solid var(--hairline); padding-top: 1rem; }
+  </style>
+  <script>
+    document.addEventListener('DOMContentLoaded', function () {
+      var picker = document.getElementById('locale-picker');
+      if (picker) picker.addEventListener('change', function () {
+        window.location.href = picker.value;
+      });
+    });
+  </script>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div>
+        <div class="brand">Niu Lai</div>
+        <div class="tagline">Mu. Trezește-te. Repetă.</div>
+      </div>
+      <div>
+        <nav aria-label="Site">
+      <a href="/ro/index.html" class="active">Asistență</a>
+      <a href="/ro/privacy.html">Confidențialitate</a>
+      <a href="/ro/terms.html">Termeni</a>
+        </nav>
+        <div class="lang">
+          <label for="locale-picker">Limbă</label>
+          <select id="locale-picker" aria-label="Limbă">
+        <option value="/ar-SA/index.html">Niu Lai</option>
+        <option value="/ca/index.html">Niu Lai</option>
+        <option value="/cs/index.html">Niu Lai</option>
+        <option value="/da/index.html">Niu Lai</option>
+        <option value="/de-DE/index.html">Niu Lai</option>
+        <option value="/el/index.html">Niu Lai</option>
+        <option value="/en-AU/index.html">Niu Lai</option>
+        <option value="/en-CA/index.html">Niu Lai</option>
+        <option value="/en-GB/index.html">Niu Lai</option>
+        <option value="/index.html">Niu Lai</option>
+        <option value="/es-ES/index.html">Niu Lai</option>
+        <option value="/es-MX/index.html">Niu Lai</option>
+        <option value="/fi/index.html">Niu Lai</option>
+        <option value="/fr-CA/index.html">Niu Lai</option>
+        <option value="/fr-FR/index.html">Niu Lai</option>
+        <option value="/he/index.html">Niu Lai</option>
+        <option value="/hi/index.html">Niu Lai</option>
+        <option value="/hr/index.html">Niu Lai</option>
+        <option value="/hu/index.html">Niu Lai</option>
+        <option value="/id/index.html">Niu Lai</option>
+        <option value="/it/index.html">Niu Lai</option>
+        <option value="/ja/index.html">Niu Lai</option>
+        <option value="/ko/index.html">Niu Lai</option>
+        <option value="/ms/index.html">Niu Lai</option>
+        <option value="/nl-NL/index.html">Niu Lai</option>
+        <option value="/no/index.html">Niu Lai</option>
+        <option value="/pl/index.html">Niu Lai</option>
+        <option value="/pt-BR/index.html">Niu Lai</option>
+        <option value="/pt-PT/index.html">Niu Lai</option>
+        <option value="/ro/index.html" selected>Niu Lai</option>
+        <option value="/ru/index.html">Niu Lai</option>
+        <option value="/sk/index.html">Niu Lai</option>
+        <option value="/sv/index.html">Niu Lai</option>
+        <option value="/th/index.html">Niu Lai</option>
+        <option value="/tr/index.html">Niu Lai</option>
+        <option value="/uk/index.html">Niu Lai</option>
+        <option value="/vi/index.html">Niu Lai</option>
+        <option value="/zh-Hans/index.html">牛来</option>
+        <option value="/zh-Hant/index.html">牛來</option>
+          </select>
+        </div>
+      </div>
+    </header>
+    <main>
+      <h1>Asistență</h1>
+      <p class="lead">Un ceas deșteptător care cere trei mu înainte să te lase să pleci și acceptă «mama» ca scuză de cinci minute. Vaca e originală. La fel vocea. Orice semănănare cu o vacă pe care o știi e coincidență.</p>
+      <h2>Cum funcționează</h2>
+      <ol class="steps">
+        <li><strong>Niu Lai te trezește.</strong> O alarmă reală de sistem, la ora setată.</li><li><strong>Mu 3 ori.</strong> Deschide provocarea și fă cea mai bună vacă.</li><li><strong>Sau spune «mama» pentru 5 minute mai mult.</strong> Niu Lai revine. Niu Lai mereu revine.</li>
+      </ol>
+      <h2>Întrebări frecvente</h2>
+      <section class="card">
+        <h3>Mu-ul tău e treaba ta.</h3>
+        <p>Audio brut de trezire nu e salvat implicit. Niu Lai ascultă doar când provocarea e pe ecran.</p>
+      </section>
+      <section class="card">
+        <h3>Audio și confidențialitate</h3>
+        <p>Niu Lai ascultă doar în provocarea activă de trezire. Detectarea mu rulează pe dispozitiv. Mu nu e parola și nu trebuie să-l păstrăm.</p>
+      </section>
+      <h2>Contact</h2>
+      <p><a href="mailto:mama@niulai.icu">Întrebări, feedback sau urgență bovină? Scrie la mama@niulai.icu.</a></p>
+    </main>
+    <footer>
+      <p class="meta">Ultima actualizare: 28 august 2026 · <a href="mailto:mama@niulai.icu">mama@niulai.icu</a></p>
+    </footer>
+  </div>
+</body>
+</html>

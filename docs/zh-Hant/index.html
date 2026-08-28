@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="zh-Hant" dir="ltr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>支援 — 牛來</title>
+  <meta name="description" content="支援 for 牛來.">
+  <link rel="canonical" href="https://niulai.icu/zh-Hant/index.html">
+  <style>
+    :root {
+      --cream: #FAF4E8;
+      --cream-soft: #A79A88;
+      --night: #100D09;
+      --night-raised: #1E1912;
+      --amber: #FFB63D;
+      --amber-dim: #3A2E17;
+      --hairline: #342C23;
+      --max: 44rem;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background: var(--night);
+      color: var(--cream);
+      line-height: 1.6;
+    }
+    a { color: var(--amber); }
+    a:hover { text-decoration: none; }
+    .wrap { max-width: var(--max); margin: 0 auto; padding: 1.5rem 1.25rem 3rem; }
+    header {
+      display: flex; flex-wrap: wrap; gap: 1rem; align-items: center;
+      justify-content: space-between; padding-bottom: 1.25rem;
+      border-bottom: 1px solid var(--hairline); margin-bottom: 2rem;
+    }
+    .brand { font-weight: 800; letter-spacing: 0.04em; font-size: 1.1rem; }
+    .tagline { color: var(--cream-soft); font-size: 0.95rem; margin-top: 0.15rem; }
+    nav { display: flex; flex-wrap: wrap; gap: 0.75rem 1rem; }
+    nav a {
+      color: var(--cream-soft); text-decoration: none; font-weight: 600; font-size: 0.95rem;
+    }
+    nav a.active, nav a:hover { color: var(--amber); }
+    .lang { margin-top: 0.5rem; }
+    .lang label { color: var(--cream-soft); font-size: 0.85rem; margin-right: 0.5rem; }
+    select {
+      background: var(--night-raised); color: var(--cream); border: 1px solid var(--hairline);
+      border-radius: 0.5rem; padding: 0.35rem 0.5rem; font: inherit;
+    }
+    h1 { font-size: clamp(1.75rem, 4vw, 2.35rem); line-height: 1.15; margin: 0 0 0.75rem; }
+    h2 {
+      font-size: 1.15rem; margin: 2rem 0 0.5rem; color: var(--amber);
+    }
+    p, li { color: var(--cream); }
+    .lead { font-size: 1.05rem; color: var(--cream-soft); margin-bottom: 1.5rem; }
+    .card {
+      background: var(--night-raised); border: 1px solid var(--hairline);
+      border-radius: 1rem; padding: 1.1rem 1.2rem; margin: 1rem 0;
+    }
+    .card h3 { margin: 0 0 0.35rem; font-size: 1rem; }
+    .card p { margin: 0; color: var(--cream-soft); }
+    ol.steps { padding-left: 1.2rem; }
+    ol.steps li { margin: 0.65rem 0; }
+    ol.steps strong { color: var(--cream); }
+    .meta { color: var(--cream-soft); font-size: 0.9rem; margin-top: 2.5rem; }
+    footer { border-top: 1px solid var(--hairline); padding-top: 1rem; }
+  </style>
+  <script>
+    document.addEventListener('DOMContentLoaded', function () {
+      var picker = document.getElementById('locale-picker');
+      if (picker) picker.addEventListener('change', function () {
+        window.location.href = picker.value;
+      });
+    });
+  </script>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div>
+        <div class="brand">牛來</div>
+        <div class="tagline">哞。醒。重來。</div>
+      </div>
+      <div>
+        <nav aria-label="Site">
+      <a href="/zh-Hant/index.html" class="active">支援</a>
+      <a href="/zh-Hant/privacy.html">隱私</a>
+      <a href="/zh-Hant/terms.html">條款</a>
+        </nav>
+        <div class="lang">
+          <label for="locale-picker">語言</label>
+          <select id="locale-picker" aria-label="語言">
+        <option value="/ar-SA/index.html">Niu Lai</option>
+        <option value="/ca/index.html">Niu Lai</option>
+        <option value="/cs/index.html">Niu Lai</option>
+        <option value="/da/index.html">Niu Lai</option>
+        <option value="/de-DE/index.html">Niu Lai</option>
+        <option value="/el/index.html">Niu Lai</option>
+        <option value="/en-AU/index.html">Niu Lai</option>
+        <option value="/en-CA/index.html">Niu Lai</option>
+        <option value="/en-GB/index.html">Niu Lai</option>
+        <option value="/index.html">Niu Lai</option>
+        <option value="/es-ES/index.html">Niu Lai</option>
+        <option value="/es-MX/index.html">Niu Lai</option>
+        <option value="/fi/index.html">Niu Lai</option>
+        <option value="/fr-CA/index.html">Niu Lai</option>
+        <option value="/fr-FR/index.html">Niu Lai</option>
+        <option value="/he/index.html">Niu Lai</option>
+        <option value="/hi/index.html">Niu Lai</option>
+        <option value="/hr/index.html">Niu Lai</option>
+        <option value="/hu/index.html">Niu Lai</option>
+        <option value="/id/index.html">Niu Lai</option>
+        <option value="/it/index.html">Niu Lai</option>
+        <option value="/ja/index.html">Niu Lai</option>
+        <option value="/ko/index.html">Niu Lai</option>
+        <option value="/ms/index.html">Niu Lai</option>
+        <option value="/nl-NL/index.html">Niu Lai</option>
+        <option value="/no/index.html">Niu Lai</option>
+        <option value="/pl/index.html">Niu Lai</option>
+        <option value="/pt-BR/index.html">Niu Lai</option>
+        <option value="/pt-PT/index.html">Niu Lai</option>
+        <option value="/ro/index.html">Niu Lai</option>
+        <option value="/ru/index.html">Niu Lai</option>
+        <option value="/sk/index.html">Niu Lai</option>
+        <option value="/sv/index.html">Niu Lai</option>
+        <option value="/th/index.html">Niu Lai</option>
+        <option value="/tr/index.html">Niu Lai</option>
+        <option value="/uk/index.html">Niu Lai</option>
+        <option value="/vi/index.html">Niu Lai</option>
+        <option value="/zh-Hans/index.html">牛来</option>
+        <option value="/zh-Hant/index.html" selected>牛來</option>
+          </select>
+        </div>
+      </div>
+    </header>
+    <main>
+      <h1>支援</h1>
+      <p class="lead">一款鬧鐘，要你哞三聲才肯放你走，也接受「媽媽」當作再睡五分鐘的藉口。牛是原創的，聲音也是。如果牠像你認識的某頭牛，純屬巧合。</p>
+      <h2>它是怎麼運作的</h2>
+      <ol class="steps">
+        <li><strong>牛來叫你起床。</strong> 貨真價實的系統鬧鐘，在你設定的時間響。</li><li><strong>哞 3 聲。</strong> 打開挑戰，拿出你最像牛的那一聲哞。</li><li><strong>或者喊一聲「媽媽」，多睡 5 分鐘。</strong> 牛來會回來。牛來總會回來。</li>
+      </ol>
+      <h2>常見問題</h2>
+      <section class="card">
+        <h3>你的哞，只是你自己的事。</h3>
+        <p>預設不會儲存任何起床錄音。只有挑戰出現在螢幕上時，牛來才會聽。</p>
+      </section>
+      <section class="card">
+        <h3>聲音與隱私</h3>
+        <p>牛來只在起床挑戰進行時才聽。哞的辨識全部在你的裝置上完成。你的哞不是密碼，我們也沒必要留著它。</p>
+      </section>
+      <h2>聯絡我們</h2>
+      <p><a href="mailto:mama@niulai.icu">有問題、回饋或牛相關緊急狀況？請寄信至 mama@niulai.icu。</a></p>
+    </main>
+    <footer>
+      <p class="meta">最後更新：2026年8月28日 · <a href="mailto:mama@niulai.icu">mama@niulai.icu</a></p>
+    </footer>
+  </div>
+</body>
+</html>
